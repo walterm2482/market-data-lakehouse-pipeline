@@ -1,0 +1,6 @@
+polars==0.18.4
+requests
+pandas
+numpy<1.22
+pyarrow<13
+matplotlib
