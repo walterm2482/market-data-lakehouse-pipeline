@@ -1,5 +1,7 @@
 # Market Data Lakehouse Pipeline
 
+This project is a Duke University course assignment for the Advanced Data Engineering module.
+
 An end-to-end Market Data Engineering pipeline implementing the Medallion Architecture (Bronze -> Silver -> Gold) in Python using Polars and Apache Parquet. The project processes BTC-USD and ETH-USD market data, applies data-quality controls, engineers point-in-time trading features, and validates the resulting Gold feature store.
 
 ## Architecture
